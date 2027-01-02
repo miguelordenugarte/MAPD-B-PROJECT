@@ -1,0 +1,6 @@
+N,name,wall_t_s,numStages,numTasks,elapsedTime,stageDuration,executorRunTime,executorCpuTime,executorDeserializeTime,executorDeserializeCpuTime,resultSerializationTime,jvmGCTime,shuffleFetchWaitTime,shuffleWriteTime,resultSize,diskBytesSpilled,memoryBytesSpilled,peakExecutionMemory,recordsRead,bytesRead,recordsWritten,bytesWritten,shuffleRecordsRead,shuffleTotalBlocksFetched,shuffleLocalBlocksFetched,shuffleRemoteBlocksFetched,shuffleTotalBytesRead,shuffleLocalBytesRead,shuffleRemoteBytesRead,shuffleRemoteBytesReadToDisk,shuffleBytesWritten,shuffleRecordsWritten
+0,counting_process,3.232091938960366,1,2,3034,3034,1602,107,477,236,2,0,0,0,3195,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+200,counting_process,1.574106807995122,1,24,1545,1545,16798,468,4822,989,41,111,0,0,38899,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+400,counting_process,0.26703990797977895,1,24,244,244,3084,90,487,105,39,91,0,0,38383,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+600,counting_process,0.2993197009782307,1,24,275,275,3320,84,467,90,56,207,0,0,38813,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+800,counting_process,0.28257381002185866,1,24,259,259,3061,75,521,83,55,116,0,0,38641,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
